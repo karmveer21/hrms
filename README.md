@@ -208,10 +208,3 @@ REACT_APP_API_URL=https://your-backend.onrender.com/api
 - Loading, empty, and error UI states throughout
 
 ---
-
-## 📝 Assumptions & Limitations
-
-- No authentication — single admin user as per the spec
-- Departments are a fixed list (can be extended in `models.py`)
-- One attendance record per employee per day (enforced in DB and API)
-- All times stored in UTC
